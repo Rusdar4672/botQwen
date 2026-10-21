@@ -1,0 +1,102 @@
+{
+  "version": "1.0",
+  "updated_at": "2026-10-20T21:19:43.948461+00:00",
+  "whims": {
+    "roles": [
+      "Go Developer",
+      "Golang Engineer",
+      "Python Developer",
+      "Backend Engineer",
+      "Fullstack (Go/Python)"
+    ],
+    "technologies": [
+      "Go",
+      "Golang",
+      "Python",
+      "ClickHouse",
+      "PostgreSQL",
+      "Docker",
+      "gRPC",
+      "Redis",
+      "Kafka",
+      "Kubernetes",
+      "Apache Kafka",
+      "SQLite",
+      "Linux",
+      "CI/CD pipelines",
+      "Nginx",
+      "Prometheus",
+      "VictoriaMetrics",
+      "Grafana",
+      "Jaeger",
+      "Protobuf",
+      "WebSockets",
+      "TCP/UDP raw sockets",
+      "E2E encryption",
+      "Playwright",
+      "Ollama/vLLM",
+      "Telethon",
+      "asyncio",
+      "FastAPI",
+      "Pydantic"
+    ],
+    "excluded_technologies": [
+      "1C",
+      "Bitrix",
+      "Wordpress",
+      "PHP",
+      "Frontend only",
+      "Junior",
+      "Intern"
+    ],
+    "work_format": "Remote (Полная удаленка)",
+    "timezone": "UTC+3 (Возможность работать из часового пояса UTC+3 / гибкие часы)",
+    "contract_types": [
+      "B2B",
+      "Contractor",
+      "Outstaff",
+      "ИП",
+      "Direct Contract",
+      "Freelance"
+    ],
+    "currency": [
+      "USD",
+      "EUR",
+      "Crypto",
+      "USDT",
+      "USDC"
+    ],
+    "min_salary_usd": 2000,
+    "custom_rules": [
+      "Строго удаленная работа (Remote, no on-site)",
+      "Возможность работать из UTC+3 без ограничений по геолокации",
+      "Без ограничений 'US/EU citizens only' или обязательного нахождения в США/ЕС",
+      "Оплата в валюте (USD/EUR) или криптовалюте",
+      "Стек: Go (Golang) и/или Python на бэкенде",
+      "B2B контракт или работа как независимый подрядчик (Contractor)",
+      "Зарплатный порог: 50% от минимальной зарплаты"
+    ]
+  },
+  "profile_facts": {
+    "name": "Артем Альдшин",
+    "title": "Senior Backend & Systems Engineer (Старший Backend & Systems Engineer)",
+    "experience_years": "5+",
+    "github": "https://github.com/Rusdar4672",
+    "contacts": {
+      "telegram": "Syruxcc",
+      "email": "kin3141592@gmail.com"
+    },
+    "form_answers": {
+      "work_authorization": "Independent Contractor / B2B outside US/EU",
+      "preferred_currency": "USD / USDT",
+      "timezone": "UTC+3",
+      "availability": "Ready to start in 1-2 weeks"
+    },
+    "resume_file": "resume.pdf",
+    "resume_text": "ARTEM ALDOSHIN Senior Backend & Systems Engineer (Go / Python)\nEmail:kin3141592@gmail.com Telegram:@Syruxcc GitHub:github.com/Rusdar4672\nLocation:Remote (UTC+3) | Independent B2B Contractor (USDT/USDC Ready)\nSenior Backend & Systems Engineer with 4+ years of production experience architecting high-throughput network\nservices, distributed event-driven pipelines, and autonomous AI/browser automation engines. Core expertise in low-\nlatency Go (goroutines, memory layout, lock-free patterns, custom wire protocols, pprof proﬁling) and asynchronous\nPython (asyncio, FastAPI, Playwright CDP, distributed workers). Proven track record in PostgreSQL/ClickHouse tuning,\nRedis state management, and delivering fault-tolerant infrastructure under strict latency SLAs.\nTECHNICAL SKILLS\nLanguages & Core: Go (concurrency patterns, runtime optimization, channels, pprof, memory layout), Python\n(asyncio, FastAPI, Pydantic, Telethon, multiprocessing)\nNetworking & AI Agents: TCP/UDP raw sockets, gRPC, Protobuf, WebSockets, E2E encryption, Playwright (Chrome DevTools\nProtocol / CDP), Local LLM orchestration (Ollama / vLLM, structured JSON outputs)\nDatabases & Messaging: PostgreSQL (EXPLAIN ANALYZE, index tuning, partitioning, connection pooling), ClickHouse, Redis\n(Pub/Sub, Lua scripts, distributed locks), Apache Kafka, SQLite\nInfrastructure & DevOps: Linux (syscalls, network stack & I/O tuning), Docker, Kubernetes, CI/CD pipelines, Nginx, Prometheus\n/ VictoriaMetrics, Grafana, Jaeger\nPROFESSIONAL EXPERIENCE & PRODUCTION SYSTEMS\nLead Backend & AI Automation Engineer — Autonomous Web Scraping & Browser Action\nEngine\nDec 2025 – Mar 2026 (4 mos)\nStack: Python, Go, asyncio, Playwright (CDP), Local LLM (Ollama/vLLM), Telethon, PostgreSQL, Redis,\nDocker\nArchitected a distributed multi-source ingestion engine monitoring 50+ web portals, REST/GraphQL endpoints, and\nTelegram streams with real-time content deduplication via Redis and PostgreSQL.\nEngineered an autonomous browser interaction agent (\"Robo-Hand\") over Chrome DevTools Protocol (CDP),\ndynamically parsing arbitrary DOM trees into normalized schemas for automated multi-step workﬂow execution.\nDeployed a local GPU-backed LLM inference pipeline generating deterministic JSON payloads to populate complex\nweb forms and handle dynamic validation with human-in-the-loop Telegram approval.\nSenior Backend & Systems Engineer — E2EMes Core (Cryptographic Data Gateway) Feb 2025 – Nov 2025\nStack: Go, Linux, gRPC, Protobuf, Raw Sockets, Redis, Docker, Prometheus\nArchitected an asynchronous, zero-metadata network core for secure data exchange, sustaining sub-millisecond p99\nrouting latency under peak production traﬃc (15k+ RPS).\nImplemented end-to-end cryptographic protocols, digital signature veriﬁcation, and ephemeral key exchange pipelines\nin pure Go without external runtime dependencies.\nOptimized custom binary wire serialization and raw TCP/UDP socket pools, eliminating hot-path heap allocations and\nreducing garbage collection pause t"
+  },
+  "feed_settings": {
+    "source_mode": "WEB_ONLY",
+    "min_match_score": 30
+  }
+}
